@@ -1,12 +1,9 @@
 # Mini-Arm
-<!-- ![](assets/assembly2.png) -->
-<div align=center>
 
-<p align="center">
-<img src="./assets/assembly2.jpg" width="720">
-</p>
+[![Mini-Arm six-axis URDF CAD animation](assets/demos/miniarm-urdf-motion.gif)](assets/demos/miniarm-urdf-motion.mp4)
 
-</div>
+Five-second looping CAD animation from the repaired URDF and registered historical ROS meshes. [Watch/download the MP4](assets/demos/miniarm-urdf-motion.mp4). This is a kinematic visualization; hardware, dynamics, and collision behavior are not demonstrated. [Design acknowledgements](#acknowledgements).
+
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 [![Python](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
